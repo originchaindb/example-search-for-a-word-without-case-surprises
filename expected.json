@@ -1,0 +1,18 @@
+[
+  [
+    {
+      "id": "T2",
+      "body": "balcony right"
+    }
+  ],
+  [
+    {
+      "id": "T1",
+      "body": "Balcony left"
+    },
+    {
+      "id": "T2",
+      "body": "balcony right"
+    }
+  ]
+]
