@@ -1,6 +1,6 @@
 # Search for a word without case surprises
 
-**Theatre ticketing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3302) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#search-for-a-word-without-case-surprises)
+**Theatre ticketing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3302)
 
 **Why did a balcony seat disappear?** A box office stored two balcony descriptions with different capital letters. A person sees the same section, but a literal search can split it in two.
 
